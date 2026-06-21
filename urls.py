@@ -1,0 +1,8 @@
+MAIN_PAGE_URL = 'https://qa-stellarburgers.education-services.ru/'
+LOGIN_PAGE_URL = f'{MAIN_PAGE_URL}login'
+FORGOT_PASSWORD_URL = f'{MAIN_PAGE_URL}forgot-password'
+RESET_PASSWORD_URL = f'{MAIN_PAGE_URL}reset-password'
+PROFILE_URL = f'{MAIN_PAGE_URL}account/profile'
+REGISTER_URL_FOR_API = f'{MAIN_PAGE_URL}api/auth/register'
+ORDER_HISTORY_URL = f'{MAIN_PAGE_URL}account/order-history'
+FEED_URL = f'{MAIN_PAGE_URL}feed'
